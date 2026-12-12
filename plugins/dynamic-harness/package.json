@@ -1,0 +1,11 @@
+{
+  "name": "omp-dynamic-harness",
+  "version": "0.1.0",
+  "author": "allentv",
+  "description": "Dynamic task harness: scoped tool surface, tiered judge guardrails, representation gate",
+  "omp": {
+    "extensions": ["./index.ts"]
+  },
+  "keywords": ["omp", "oh-my-pi", "extension", "harness", "sandbox", "guardrails", "judge"],
+  "license": "MIT"
+}
