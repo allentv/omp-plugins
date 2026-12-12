@@ -15,8 +15,10 @@
  *     -> before_agent_start: classify (L0 rules -> L2 LLM-judge escalation)
  *     -> apply profile: scoped tool surface, approval overrides,
  *        contract allow rules, interceptor question rule (L1 System One judge)
- *     -> tool_call: lexical scope gate (blocks out-of-root writes, records escapes)
- *     -> tool_approval_requested: L2 escalation judge answers pre-filtered prompts
+ *     -> tool_call: scope gate — symlink-resolved root check across every write
+ *        payload shape; escape-shaped bash attempts recorded for L1/L2
+ *     -> tool_approval_requested: L2 judge answers only provenance-matched
+ *        escape prompts (contained profile), never user-policy prompts
  *     -> agent_end: representation gate — one summary of boundary effects
  *     -> session_stop: blocks settle once for TUI review when unvetted
  *        approved effects exist (bounded, never blocks headless)
