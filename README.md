@@ -18,6 +18,7 @@ omp plugin install skill-discovery@allentv-omp-plugins
 |---|---|
 | [job-monitor](plugins/job-monitor/) | Real-time background job monitoring with live progress updates |
 | [skill-discovery](plugins/skill-discovery/) | Lazy-load skills on demand with a compact index and search tool |
+| [dynamic-harness](plugins/dynamic-harness/) | Dynamic task harness: scoped tools, tiered judge guardrails, representation gate |
 
 ## Adding a plugin
 

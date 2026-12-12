@@ -23,6 +23,13 @@
       "source": "./skill-discovery",
       "category": "productivity",
       "keywords": ["skills", "lazy-loading", "discovery", "search"]
+    },
+    {
+      "name": "dynamic-harness",
+      "description": "Dynamic task harness: scoped tool surface, tiered judge guardrails, representation gate",
+      "source": "./dynamic-harness",
+      "category": "productivity",
+      "keywords": ["harness", "sandbox", "guardrails", "judge", "approvals"]
     }
   ]
 }
